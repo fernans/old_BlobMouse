@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="BlobMouse" />
+		<Option pch_mode="2" />
+		<Option compiler="gcc" />
+		<Build>
+			<Target title="Release">
+				<Option output="bin\Release\BlobMouse" prefix_auto="1" extension_auto="1" />
+				<Option working_dir="bin\Release" />
+				<Option object_output="obj\Release\" />
+				<Option type="0" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-O2" />
+					<Add option="-Wall" />
+				</Compiler>
+				<Linker>
+					<Add library="libhighgui200.dll.a" />
+					<Add library="libcv200.dll.a" />
+					<Add library="libcvaux200.dll.a" />
+					<Add library="libcxcore200.dll.a" />
+				</Linker>
+			</Target>
+		</Build>
+		<Compiler>
+			<Add option="-Wall" />
+			<Add option="-DWIN32" />
+			<Add option="-DTIXML_USE_STL" />
+			<Add directory="XXX-XXX-XXX" />  <!-- external path -->
+			<Add directory="include" />
+			<Add directory="XXX-XXX-XXX" />  <!-- external path -->
+		</Compiler>
+		<Linker>
+			<Add library="libfltk2.a" />
+			<Add library="ole32" />
+			<Add library="uuid" />
+			<Add library="comctl32" />
+			<Add library="wsock32" />
+			<Add library="m" />
+			<Add library="gdi32" />
+			<Add library="user32" />
+			<Add library="kernel32" />
+			<Add directory="XXX-XXX-XXX" />  <!-- external path -->
+			<Add directory="lib" />
+			<Add directory="XXX-XXX-XXX" />  <!-- external path -->
+		</Linker>
+		<Unit filename="AppWindow.cpp" />
+		<Unit filename="AppWindow.h" />
+		<Unit filename="ShivaUtil.h" />
+		<Unit filename="config.cpp" />
+		<Unit filename="config.h" />
+		<Unit filename="main.cpp" />
+		<Unit filename="tinyxml\tinystr.cpp" />
+		<Unit filename="tinyxml\tinystr.h" />
+		<Unit filename="tinyxml\tinyxml.cpp" />
+		<Unit filename="tinyxml\tinyxml.h" />
+		<Unit filename="tinyxml\tinyxmlerror.cpp" />
+		<Unit filename="tinyxml\tinyxmlparser.cpp" />
+		<Unit filename="..\..\..\..\ShivaDev\S3DClient\S3DClient_Wrapper.h" />
+		<Unit filename="..\..\..\..\ShivaDev\S3DX\S3DXAIVariable.h" />
+		<Unit filename="..\..\..\..\ShivaDev\S3DX\S3DXTypes.h" />
+		<Extensions>
+			<code_completion />
+			<envvars />
+			<debugger />
+		</Extensions>
+	</Project>
+</CodeBlocks_project_file>

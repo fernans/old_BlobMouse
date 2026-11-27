@@ -1,0 +1,25 @@
+<config>
+
+<fondo url="data/fondo_blanco.jpg" />
+<fondo url="data/fondo_gris.jpg" />
+<fondo url="data/fondo_negro.jpg" />
+<fondo url="data/fondo_rosa.jpg" />
+
+<pincel url="data/pincel_small.tga" borde="data/pincel_small_borde.tga" />
+<pincel url="data/pincel_big.tga" borde="data/pincel_big_borde.tga" />
+<pincel url="data/pincel_bisel.tga" borde="data/pincel_bisel_borde.tga" />
+<pincel url="data/pincel_brocha.tga" borde="data/pincel_brocha_borde.tga" />
+
+<goma url="data/pincel_bisel.tga" />
+<goma url="data/pincel_bisel.tga" />
+
+<color r=255 g=255 b=255 />
+<color r=0 g=0 b=0 />
+<color r=115 g=115 b=115 />
+<color r=198 g=198 b=198 />
+<color r=222 g=33 b=123 />
+<color r=248 g=131 b=157 />
+<color r=164 g=0 b=0 />
+<color r=65 g=0 b=82 />
+
+</config>

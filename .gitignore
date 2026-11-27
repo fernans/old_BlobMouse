@@ -1,0 +1,32 @@
+# Code::Blocks / MinGW build intermediates
+obj/
+*.o
+
+# IDE local and user-specific state
+.vs/
+.idea/
+*.user
+*.suo
+*.opendb
+*.VC.db
+*.log
+
+# OS and editor temporary files
+Thumbs.db
+.DS_Store
+*~
+*.tmp
+*.bak
+
+# Local secrets and certificates (must never be committed)
+.env
+*.pem
+*.key
+*.p12
+*.pfx
+*.mobileprovision
+credentials*
+
+# Reference copies of other projects (never published)
+Copia de */
+Backup_old/

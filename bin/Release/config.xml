@@ -1,0 +1,8 @@
+<config>
+    <stk pack="main.stk" startup="S3DStartup.stk" />
+    <mascara url="none.jpeg" />
+    <camara id="0" width="640" height="480" fps="30" />
+    <blob area="15" Hmin="0" Hmax="255" Smin="0" Smax="255" Vmin="237" Vmax="255" />
+    <vista fullscreen="true" width="640" height="480" />
+    <calibracion p1x="0.348437" p1y="0.229167" p2x="0.760938" p2y="0.229167" p3x="0.282813" p3y="0.633333" p4x="0.835938" p4y="0.6825" />
+</config>

@@ -1,0 +1,171 @@
+# depslib dependency file v1.0
+# XXX-XXX-XXX (external path) - private build-machine paths replaced
+1292579423 source:XXX-XXX-XXX/main.cpp
+	"AppWindow.h"
+
+1257103548 XXX-XXX-XXX/include\fl\fl.h
+	"Enumerations.H"
+
+1246524138 XXX-XXX-XXX/include\fl\enumerations.h
+	"Fl_Export.H"
+
+1113606798 XXX-XXX-XXX/include\fl\fl_export.h
+
+1121416494 XXX-XXX-XXX/include\fl\fl_window.h
+	"Fl_Group.H"
+
+1224408906 XXX-XXX-XXX/include\fl\fl_group.h
+	"Fl_Widget.H"
+
+1195485708 XXX-XXX-XXX/include\fl\fl_widget.h
+	"Enumerations.H"
+
+1113606798 XXX-XXX-XXX/include\fl\fl_box.h
+	"Fl_Widget.H"
+
+1292601880 XXX-XXX-XXX/appwindow.h
+	<FL/Fl.H>
+	<FL/Fl_Window.H>
+	<FL/Fl_Button.H>
+	<iostream>
+	<stdio.h>
+	"cv.h"
+	"config.h"
+
+1113606798 XXX-XXX-XXX/include\fl\fl_button.h
+	"Fl_Widget.H"
+
+1276595408 source:XXX-XXX-XXX/tinyxml\tinystr.cpp
+	"tinystr.h"
+
+1276595408 XXX-XXX-XXX/tinyxml\tinystr.h
+	<assert.h>
+	<string.h>
+
+1276595408 source:XXX-XXX-XXX/tinyxml\tinyxml.cpp
+	<ctype.h>
+	<sstream>
+	<iostream>
+	"tinyxml.h"
+
+1276595408 XXX-XXX-XXX/tinyxml\tinyxml.h
+	<ctype.h>
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<assert.h>
+	<string>
+	<iostream>
+	<sstream>
+	"tinystr.h"
+
+1276595408 source:XXX-XXX-XXX/tinyxml\tinyxmlerror.cpp
+	"tinyxml.h"
+
+1276595408 source:XXX-XXX-XXX/tinyxml\tinyxmlparser.cpp
+	<ctype.h>
+	<stddef.h>
+	"tinyxml.h"
+	<windows.h>
+
+1292607643 XXX-XXX-XXX/config.h
+	<iostream>
+	<stdio.h>
+
+1253998110 XXX-XXX-XXX/include\opencv\cv.h
+	<chdl.h>
+	"cxcore.h"
+	"cvtypes.h"
+	"cv.hpp"
+	"cvcompat.h"
+
+1253998110 XXX-XXX-XXX/include\opencv\cxcore.h
+	"ipl.h"
+	"ipl/ipl.h"
+	"cxtypes.h"
+	"cxerror.h"
+	"cvver.h"
+	"cxcore.hpp"
+
+1254328356 XXX-XXX-XXX/include\opencv\cxtypes.h
+	<assert.h>
+	<stdlib.h>
+	<string.h>
+	<float.h>
+	<stdint.h>
+	<emmintrin.h>
+	<mmintrin.h>
+	<fastmath.h>
+	<math.h>
+	<ipl.h>
+	<ipl/ipl.h>
+
+1253998110 XXX-XXX-XXX/include\opencv\cxerror.h
+
+1254323310 XXX-XXX-XXX/include\opencv\cvver.h
+
+1254323310 XXX-XXX-XXX/include\opencv\cxcore.hpp
+	"cxmisc.h"
+	<algorithm>
+	<cmath>
+	<complex>
+	<map>
+	<new>
+	<string>
+	<vector>
+	"cxoperations.hpp"
+	"cxmat.hpp"
+	"cxflann.h"
+
+1253998110 XXX-XXX-XXX/include\opencv\cxmisc.h
+	"cvconfig.h"
+	<limits.h>
+	"omp.h"
+	<malloc.h>
+	<alloca.h>
+	<stdlib.h>
+
+1254323310 XXX-XXX-XXX/include\opencv\cxoperations.hpp
+	<string.h>
+	<limits.h>
+	<ext/atomicity.h>
+	<bits/atomicity.h>
+	"windows.h"
+
+1254326198 XXX-XXX-XXX/include\opencv\cxmat.hpp
+	<limits.h>
+
+1253998110 XXX-XXX-XXX/include\opencv\cxflann.h
+
+1253998110 XXX-XXX-XXX/include\opencv\cvtypes.h
+	<assert.h>
+	<stdlib.h>
+
+1254090844 XXX-XXX-XXX/include\opencv\cv.hpp
+
+1253998110 XXX-XXX-XXX/include\opencv\cvcompat.h
+	<string.h>
+
+1253998110 XXX-XXX-XXX/include\opencv\highgui.h
+	"cxcore.h"
+	<windows.h>
+	<chdl.h>
+	"highgui.hpp"
+
+1253998112 XXX-XXX-XXX/include\opencv\highgui.hpp
+
+1292601857 source:XXX-XXX-XXX/appwindow.cpp
+	"AppWindow.h"
+
+1292607695 source:XXX-XXX-XXX/config.cpp
+	"config.h"
+	"tinyxml/tinyxml.h"
+
+1192650898 XXX-XXX-XXX/fltk\string.h
+	<string.h>
+	<stdarg.h>
+	<stdio.h>
+	"FL_API.h"
+
+1158624848 XXX-XXX-XXX/fltk\fl_api.h
+
